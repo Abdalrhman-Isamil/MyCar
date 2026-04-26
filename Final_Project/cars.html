@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Preview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/cars.css" />
+  <link rel="stylesheet" href="css/details.css" />
+</head>
+<body>
+<!-- Cars Collection Section -->
+  <!-- ══════════════════════════════
+       CARS COLLECTION
+  ══════════════════════════════ -->
+  <section class="cars-section" id="cars">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Our Fleet</span>
+      <h2 class="sec-title">Premium <span class="accent">Collection</span></h2>
+      <p class="sec-sub">Hand-picked machines for elite drivers. Filter and find yours.</p>
+    </div>
+    <div id="noResults" class="no-results" style="display:none">
+      <i class="fa-solid fa-car-burst"></i>
+      <h3>No Cars Found</h3>
+      <p>Adjust your filters or search terms.</p>
+      <button id="resetFilter" class="btn-primary" style="margin-top:1rem">Reset Filters</button>
+    </div>
+    <div class="cars-layout">
+      <!-- SIDEBAR -->
+      <aside class="filter-sidebar reveal-left">
+        <div class="filter-title"><i class="fa-solid fa-sliders"></i> Filter</div>
+        <div class="fg">
+          <div class="fg-label">Brand</div>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="bmw" checked /> BMW</label>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="audi" checked /> Audi</label>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="mercedes" checked /> Mercedes</label>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="porsche" checked /> Porsche</label>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Max Price</div>
+          <div class="range-minmax"><span>$20k</span><span>$250k</span></div>
+          <input type="range" min="20000" max="250000" value="250000" id="priceRange" class="price-slider" />
+          <div class="range-val">Up to: <strong id="priceDisplay">$250,000</strong></div>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Year</div>
+          <label class="fc"><input type="checkbox" data-filter="year" value="2024" checked /> 2024</label>
+          <label class="fc"><input type="checkbox" data-filter="year" value="2023" checked /> 2023</label>
+          <label class="fc"><input type="checkbox" data-filter="year" value="2022" checked /> 2022</label>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Fuel</div>
+          <label class="fc"><input type="checkbox" data-filter="fuel" value="petrol" checked /> Petrol</label>
+          <label class="fc"><input type="checkbox" data-filter="fuel" value="electric" checked /> Electric</label>
+          <label class="fc"><input type="checkbox" data-filter="fuel" value="hybrid" checked /> Hybrid</label>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Transmission</div>
+          <label class="fc"><input type="checkbox" data-filter="gear" value="auto" checked /> Automatic</label>
+          <label class="fc"><input type="checkbox" data-filter="gear" value="dsg" checked /> DSG</label>
+        </div>
+        <button class="btn-apply" id="applyFilter">Apply Filters</button>
+        <button class="btn-reset" id="resetFilter2">Reset All</button>
+      </aside>
+      <div class="cars-grid" id="carsGrid"></div>
+    </div>
+  </section>
+</body>
+</html>
+
+
+
+

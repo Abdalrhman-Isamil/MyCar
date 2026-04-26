@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Preview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/details.css" />
+</head>
+<body>
+<!-- Header Section -->
+  <!-- ══════════════════════════════
+       HEADER
+  ══════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header-scan-line"></div>
+    <div class="header-bottom-glow"></div>
+    <div class="header-inner">
+      <!-- LOGO -->
+      <a href="#home" class="logo" aria-label="My Car Home">
+        <div class="logo-text-wrap">
+          <span class="logo-name">My<em>Car</em></span>
+          <span class="logo-tagline">LUXURY AUTOMOBILES</span>
+        </div>
+      </a>
+      <!-- DESKTOP NAV -->
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active"><span>Home</span></a>
+        <!-- BUY NOW MEGA DROPDOWN -->
+        <div class="nav-mega-wrap" id="buyNowWrap">
+          <button class="nav-link buy-now-btn" id="buyNowBtn" aria-expanded="false" aria-haspopup="true">
+            <span>Buy Now</span> <i class="fa-solid fa-chevron-down buy-chevron"></i>
+          </button>
+          <div class="mega-dropdown" id="megaDropdown" role="menu">
+            <div class="mega-inner">
+              <!-- TWO COLUMNS -->
+              <div class="mega-cols">
+                <!-- SEARCH BY MAKE logo -->
+                <div class="mega-col">
+                  <h4 class="mega-col-title"><i class="fa-solid fa-car"></i> Search by Make</h4>
+                  <div class="mega-brand-grid">
+                    <button class="mega-brand-item" data-brand-filter="bmw" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/BMW_logo_(white).svg.png" alt="BMW" />
+                      </div>
+                      <span>BMW</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="audi" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/audi-brand-symbol-logo-white-design-german-cars-vector-45971916.avif"
+                          alt="Audi" />
+                      </div>
+                      <span>Audi</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="mercedes" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/mercedes-brand-logo-symbol-white-design-german-car-vector-46100382.avif"
+                          alt="Mercedes" />
+                      </div>
+                      <span>Mercedes</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="porsche" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/be58562e9797263b5670edf49e0f9f6d.jpg" alt="Porsche" />
+                      </div>
+                      <span>Porsche</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="ferrari" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/db8c7bf827f36ae0bce48444ff22c2ff.jpg" alt="Ferrari" />
+                      </div>
+                      <span>Ferrari</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="lamborghini" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/f1cb47a1862122e97e26fa1b37a7e810.jpg" alt="Lamborghini" />
+                      </div>
+                      <span>Lamborghini</span>
+                    </button>
+                  </div>
+                </div>
+                <!-- SEARCH BY MODEL & BODY -->
+                <div class="mega-col mega-col-border">
+                  <h4 class="mega-col-title" style="margin-top:1.2rem"><i class="fa-solid fa-tags"></i> Body Type</h4>
+                  <ul class="mega-list">
+                    <li><button class="mega-list-btn" data-type-filter="suv" data-close-mega>SUV</button></li>
+                    <li><button class="mega-list-btn" data-type-filter="sedan" data-close-mega>Sedan</button></li>
+                    <li><button class="mega-list-btn" data-type-filter="sport" data-close-mega>Sport / Coupe</button>
+                    </li>
+                    <li><button class="mega-list-btn" data-type-filter="electric" data-type-is-fuel="true"
+                        data-close-mega>Electric</button></li>
+                    <li><a href="#cars" class="mega-view-all" data-close-mega>View All <i
+                          class="fa-solid fa-arrow-right"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#brands-sec" class="nav-link"><span>Brands</span></a>
+        <a href="#cars" class="nav-link"><span>Cars</span></a>
+        <a href="#how-it-works" class="nav-link"><span>How It Works</span></a>
+        <a href="#team" class="nav-link"><span>Team</span></a>
+        <a href="#why-us" class="nav-link"><span>Features</span></a>
+        <a href="#testimonials" class="nav-link"><span>Reviews</span></a>
+        <a href="#contact" class="nav-link"><span>Contact</span></a>
+      </nav>
+      <!-- HEADER RIGHT -->
+      <div class="header-right">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="btn-theme" title="Toggle Theme (Light/Dark)">
+          <i class="fa-solid fa-sun sun-icon"></i>
+          <i class="fa-solid fa-moon moon-icon"></i>
+        </button>
+        <button class="btn-auth-login" id="btnLogin" onclick="openAuthModal('login')">
+          <i class="fa-regular fa-user"></i> Login
+        </button>
+        <button class="btn-auth-signup" id="btnSignup" onclick="openAuthModal('signup')">
+          Sign Up
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#home" class="mob-link" data-close>Home</a>
+      <a href="#brands-sec" class="mob-link" data-close>Brands</a>
+      <a href="#cars" class="mob-link" data-close>Cars</a>
+      <a href="#how-it-works" class="mob-link" data-close>How It Works</a>
+      <a href="#team" class="mob-link" data-close>Team</a>
+      <a href="#why-us" class="mob-link" data-close>Features</a>
+      <a href="#testimonials" class="mob-link" data-close>Reviews</a>
+      <a href="#contact" class="mob-link" data-close>Contact</a>
+      <a href="#cars" class="btn-cta mob-cta" data-close>Browse Cars <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </header>
+</body>
+</html>
+
+
+
+

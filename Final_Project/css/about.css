@@ -1,0 +1,135 @@
+﻿.about-section {
+  padding: 8rem 3rem;
+  background: var(--bg)
+}
+
+.about-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  gap: 6rem;
+  align-items: center
+}
+
+.about-text {
+  flex: 1
+}
+
+.about-text p {
+  color: var(--tm);
+  font-size: .98rem;
+  line-height: 1.85
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.8rem
+}
+
+.ab-feat {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  background: var(--card-bg);
+  border: 1px solid var(--bd);
+  padding: .85rem 1.1rem;
+  border-radius: var(--rsm);
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--tm);
+  transition: all .3s
+}
+
+.ab-feat:hover {
+  border-color: var(--bdh);
+  color: var(--n)
+}
+
+.ab-feat i {
+  color: var(--n);
+  font-size: 1rem;
+  width: 18px;
+  text-align: center
+}
+
+.about-visual {
+  flex: 1.1;
+  position: relative
+}
+
+.about-img-frame {
+  border-radius: var(--rlg);
+  overflow: hidden;
+  position: relative
+}
+
+.about-img-shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--nd) 0%, transparent 60%);
+  animation: shinePulse 4s ease-in-out infinite alternate
+}
+
+@keyframes shinePulse {
+  to {
+    opacity: .3
+  }
+}
+
+.about-award {
+  position: absolute;
+  bottom: 1.4rem;
+  left: 1.4rem;
+  background: var(--head-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--bd);
+  border-radius: var(--r);
+  padding: .9rem 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-size: .88rem;
+  font-weight: 800;
+  color: var(--tw)
+}
+
+.about-award i {
+  color: var(--gold);
+  font-size: 1.4rem
+}
+
+.about-floating-stat {
+  position: absolute;
+  top: -1.2rem;
+  right: -1.2rem;
+  background: var(--nd);
+  border: 1px solid var(--bdh);
+  backdrop-filter: blur(16px);
+  border-radius: var(--r);
+  padding: .9rem 1.4rem;
+  text-align: center;
+  animation: floatStat 4s ease-in-out infinite alternate
+}
+
+@keyframes floatStat {
+  to {
+    transform: translateY(-8px)
+  }
+}
+
+.afs-num {
+  display: block;
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: var(--n);
+  text-shadow: var(--nsoft)
+}
+
+.afs-lbl {
+  font-size: .75rem;
+  color: var(--tm);
+  font-weight: 600
+}
+

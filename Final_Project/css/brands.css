@@ -1,0 +1,65 @@
+﻿.brands-section {
+  padding: 6rem 0
+}
+
+.marquee-shell {
+  position: relative;
+  overflow: hidden
+}
+
+.marquee-shell::before,
+.marquee-shell::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 15%;
+  z-index: 5;
+  pointer-events: none
+}
+
+.marquee-shell::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg), transparent)
+}
+
+.marquee-shell::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg), transparent)
+}
+
+.marquee-row {
+  display: flex;
+  gap: 1.4rem;
+  width: max-content;
+  animation: marqueeLeft 22s linear infinite;
+  padding: .5rem 0
+}
+
+.brand-chip {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  background: var(--card-bg);
+  border: 1px solid var(--bd);
+  border-radius: var(--r);
+  padding: .85rem 1.5rem;
+  font-size: .95rem;
+  font-weight: 800;
+  color: var(--tm);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all .3s var(--ease)
+}
+
+.brand-chip i {
+  color: var(--n)
+}
+
+.brand-chip:hover {
+  border-color: var(--bdh);
+  color: var(--tw);
+  background: var(--nd);
+  box-shadow: var(--nsoft)
+}
+

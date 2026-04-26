@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Preview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/details.css" />
+</head>
+<body>
+<!-- Hero Section -->
+  <!-- ══════════════════════════════
+       HERO  (Pure Cinematic Video)
+  ══════════════════════════════ -->
+  <section class="hero" id="home">
+    <!-- Cinematic Racing Video Background -->
+    <div class="hero-video-wrap">
+      <video class="hero-video" autoplay muted loop playsinline poster="">
+        <source
+          src="https://assets.mixkit.co/videos/preview/mixkit-super-car-driving-through-a-mountain-road-42780-large.mp4"
+          type="video/mp4" />
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+    <!-- Animated overlays -->
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-scanline-anim"></div>
+    <!-- CONTENT -->
+    <div class="hero-body center-focused">
+      <div class="hero-text fade-up" style="--fd:.2s">
+        <div class="hero-pill"><i class="fa-solid fa-crown"></i> #1 Luxury Platform · UAE 2024</div>
+        <h1 class="hero-h1">
+          <span class="h1-line1">Experience The</span>
+          <span class="h1-line2 glitch" data-text="Extraordinary">Extraordinary</span>
+        </h1>
+        <p class="hero-sub">Browse 500+ premium certified vehicles from the world's most iconic brands. Experience
+          breathtaking power, ultimate comfort, and unmatched prestige.</p>
+        <div class="hero-actions center-actions">
+          <a href="#cars" class="btn-primary">Explore Collection <i class="fa-solid fa-chevron-right"></i></a>
+          <button id="engineBtn" class="btn-ghost"><i class="fa-solid fa-circle-play"></i> Watch Showreel</button>
+        </div>
+        <div class="trust-row center-trust">
+          <div class="trust-chip"><i class="fa-solid fa-shield-halved"></i> Certified</div>
+          <div class="trust-divider"></div>
+          <div class="trust-chip"><i class="fa-solid fa-rotate"></i> 7-Day Return</div>
+          <div class="trust-divider"></div>
+          <div class="trust-chip"><i class="fa-solid fa-headset"></i> 24/7 Support</div>
+        </div>
+      </div>
+    </div>
+    <!-- SEARCH BAR -->
+    <div class="search-wrap fade-up" style="--fd:.8s">
+      <div class="search-box">
+        <div class="sf">
+          <label class="sf-label"><i class="fa-solid fa-car"></i> Car Type</label>
+          <div class="sf-select-wrap">
+            <select id="searchType">
+              <option value="">All Types</option>
+              <option value="sedan">Sedan</option>
+              <option value="suv">SUV</option>
+              <option value="sport">Sport</option>
+              <option value="coupe">Coupe</option>
+            </select>
+            <i class="fa-solid fa-chevron-down sf-arrow"></i>
+          </div>
+        </div>
+        <div class="sf-sep"></div>
+        <div class="sf">
+          <label class="sf-label"><i class="fa-solid fa-tag"></i> Max Price</label>
+          <div class="sf-select-wrap">
+            <select id="searchPrice">
+              <option value="">Any Price</option>
+              <option value="70000">Up to $70k</option>
+              <option value="100000">Up to $100k</option>
+              <option value="150000">Up to $150k</option>
+              <option value="999999">$150k+</option>
+            </select>
+            <i class="fa-solid fa-chevron-down sf-arrow"></i>
+          </div>
+        </div>
+        <div class="sf-sep"></div>
+        <div class="sf">
+          <label class="sf-label"><i class="fa-solid fa-gas-pump"></i> Fuel</label>
+          <div class="sf-select-wrap">
+            <select id="searchFuel">
+              <option value="">All Fuels</option>
+              <option value="petrol">Petrol</option>
+              <option value="electric">Electric</option>
+              <option value="hybrid">Hybrid</option>
+            </select>
+            <i class="fa-solid fa-chevron-down sf-arrow"></i>
+          </div>
+        </div>
+        <div class="sf-input-group">
+          <input type="text" id="searchTextInput" placeholder='Search brand, model…' />
+          <button class="btn-mic" id="voiceBtn" title="Voice Search">
+            <i class="fa-solid fa-microphone" id="micIcon"></i>
+          </button>
+          <button class="btn-search-go" id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i> Search
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,47 @@
+﻿.why-section {
+  padding: 7rem 3rem;
+  background: var(--bg2)
+}
+
+.why-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem
+}
+
+.why-card {
+  background: var(--card-bg);
+  border: 1px solid var(--bd);
+  border-radius: var(--rlg);
+  padding: 2.2rem 1.8rem;
+  transition: all .4s var(--ease);
+  position: relative
+}
+
+.why-card:hover {
+  border-color: var(--bdh);
+  transform: translateY(-7px);
+  box-shadow: 0 14px 45px rgba(0, 0, 0, .1), var(--nsoft)
+}
+
+[data-theme="dark"] .why-card:hover {
+  box-shadow: 0 14px 45px rgba(0, 0, 0, .6), var(--nsoft)
+}
+
+.why-icon-box {
+  width: 58px;
+  height: 58px;
+  background: var(--nd);
+  border: 1px solid rgba(22, 199, 255, .25);
+  border-radius: var(--r);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  color: var(--n);
+  margin-bottom: 1.4rem;
+  transition: all .3s
+}
+

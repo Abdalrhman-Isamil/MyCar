@@ -1,0 +1,64 @@
+﻿.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  transition: opacity .6s var(--ease), visibility .6s
+}
+
+.page-loader.done {
+  opacity: 0;
+  visibility: hidden
+}
+
+.m-logo-loader {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transform: scale(1.8)
+}
+
+.loader-bar {
+  width: 180px;
+  height: 3px;
+  background: var(--bd);
+  border-radius: 3px;
+  overflow: hidden
+}
+
+.loader-fill {
+  height: 100%;
+  background: var(--n);
+  border-radius: 3px;
+  animation: loaderFill 1.6s var(--ease) forwards
+}
+
+@keyframes loaderFill {
+  from {
+    width: 0
+  }
+
+  to {
+    width: 100%
+  }
+}
+
+/* ════════ LOADER BRAND TEXT ════════ */
+.loader-brand-text {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #fff;
+  line-height: 1;
+}
+
+.loader-brand-text em {
+  color: #16c7ff;
+  font-style: normal;
+}
+

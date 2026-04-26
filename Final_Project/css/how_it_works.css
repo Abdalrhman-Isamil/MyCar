@@ -1,0 +1,77 @@
+﻿/* ═════════════════════ OTHER SECTIONS (How, Why, About, Testi) ═════════════════════ */
+.how-section {
+  padding: 7rem 3rem;
+  background: var(--bg);
+  border-top: 1px solid var(--bd);
+  border-bottom: 1px solid var(--bd)
+}
+
+.how-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  position: relative
+}
+
+.how-card {
+  background: var(--card-bg);
+  border: 1px solid var(--bd);
+  border-radius: var(--rlg);
+  padding: 2rem 1.6rem;
+  position: relative;
+  overflow: hidden;
+  transition: all .4s var(--ease)
+}
+
+.how-card:hover {
+  border-color: var(--bdh);
+  transform: translateY(-6px);
+  box-shadow: 0 14px 44px rgba(0, 0, 0, .1), var(--nsoft)
+}
+
+[data-theme="dark"] .how-card:hover {
+  box-shadow: 0 14px 44px rgba(0, 0, 0, .6), var(--nsoft)
+}
+
+.how-num {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--nd);
+  line-height: 1;
+  margin-bottom: 1rem
+}
+
+.how-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--nd);
+  border: 1px solid rgba(22, 199, 255, .25);
+  border-radius: var(--r);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  color: var(--n);
+  margin-bottom: 1.2rem;
+  transition: all .3s
+}
+
+.how-card h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: .65rem;
+  color: var(--tw)
+}
+
+.how-connector {
+  position: absolute;
+  top: 3rem;
+  right: -1.5rem;
+  width: 3rem;
+  height: 2px;
+  background: linear-gradient(to right, var(--nd), transparent);
+  z-index: 10
+}
+
